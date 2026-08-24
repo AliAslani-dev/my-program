@@ -1,4 +1,6 @@
 import { iranYekan } from "./fonts";
+import ThemeRegistry from "@/theme/ThemeRegistry";
+import Header from "@/components/layout/Header";
 
 export default function RootLayout({
   children,
@@ -8,7 +10,10 @@ export default function RootLayout({
   return (
     <html lang="fa" dir="rtl">
       <body className={iranYekan.variable}>
-        {children}
+        <ThemeRegistry>
+          <Header />
+          {children}
+        </ThemeRegistry>
       </body>
     </html>
   );
